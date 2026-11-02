@@ -1,4 +1,4 @@
-Version 0.2.0 is all about bringing davey up to parity with libdave and fixing a lot of bugs. You should find this version a lot more stable, especially with handling packets during transitions. Theres a handful of breaking changes though.
+Version 0.2.0 is all about bringing davey up to parity with libdave and fixing a lot of bugs. You should find this version a lot more secure and a lot more stable, especially with handling packets during transitions. Theres a handful of breaking changes though.
 
 - **`process_welcome` now allows for a list of recognized user IDs, which INCLUDES your own ID! (because you are apart of the group)** You should've already been having your own set of IDs from the websocket, but now processing welcomes use it to reject any rogue IDs in the welcome.
 ```js
